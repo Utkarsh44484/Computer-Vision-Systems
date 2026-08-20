@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE & Editor Settings
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project Data & Datasets
+data/
+output_csv/
+tensor_data/
+UCF11_updated_mpg/
+UCF11_updated_mpg (1).rar
+
+# Video Inputs and Generated Video Outputs
+*.avi
+tracking_train.avi
+tracking_test.avi
+train_output.avi
+test_output.avi
+
+# Large Archives & Model Weights
+*.zip
+*.rar
+25CS60R75_Assignment3/
+25CS60R75_Assignment3.zip
+Assignment 3.pdf
+*.pt
+*.pth
+yolov8n.pt
+
+# Scratch & Temporary Logs
+scratch/
+.system_generated/
