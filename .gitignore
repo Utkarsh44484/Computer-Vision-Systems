@@ -25,12 +25,14 @@ tensor_data/
 UCF11_updated_mpg/
 UCF11_updated_mpg (1).rar
 
-# Video Inputs and Generated Video Outputs
-*.avi
+# Raw Video Inputs & Root Videos (Ignored at root)
 tracking_train.avi
 tracking_test.avi
 train_output.avi
 test_output.avi
+
+# Allow output tracking videos inside 03_tracking_by_detection folder
+!03_tracking_by_detection/*.avi
 
 # Large Archives & Model Weights
 *.zip
