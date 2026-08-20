@@ -56,13 +56,15 @@ Tracked Output
 
 ## Multi-Object Tracking Output Demos
 
-The rendered output videos displaying bounding box detections, persistent Track IDs, and fading motion trajectories:
+The animated tracking outputs below display bounding box detections, persistent Track IDs, and fading motion trajectories:
 
-### Tracking Result - Training Stream (`train_output.mp4`)
-<video src="03_tracking_by_detection/train_output.mp4" controls width="100%"></video>
+### Tracking Result - Training Stream (`train_output.gif`)
+![Training Video Tracking Output](03_tracking_by_detection/train_output.gif)
+*Download video: [train_output.mp4](03_tracking_by_detection/train_output.mp4)*
 
-### Tracking Result - Test Stream (`test_output.mp4`)
-<video src="03_tracking_by_detection/test_output.mp4" controls width="100%"></video>
+### Tracking Result - Test Stream (`test_output.gif`)
+![Test Video Tracking Output](03_tracking_by_detection/test_output.gif)
+*Download video: [test_output.mp4](03_tracking_by_detection/test_output.mp4)*
 
 ---
 
@@ -93,7 +95,7 @@ The rendered output videos displaying bounding box detections, persistent Track 
 | :--- | :--- | :--- | :--- |
 | **Temporal Action Recognition** | ResNet-18 + LSTM | UCF11 (11 classes) | **45.10% Test Accuracy** (5 epochs) |
 | **Vision Transformer** | ViT from Scratch | CIFAR-10 (10 classes) | **69.94% Test Accuracy** (25 epochs) |
-| **Multi-Object Tracking** | YOLOv8 + Kalman + Hungarian | Tracking Videos | **Rendered video outputs** (`train_output.mp4`, `test_output.mp4`) |
+| **Multi-Object Tracking** | YOLOv8 + Kalman + Hungarian | Tracking Videos | **Rendered video outputs** (`train_output.gif`, `test_output.gif`) |
 
 ---
 
@@ -117,6 +119,8 @@ Computer-Vision-Systems/
 │
 └── 03_tracking_by_detection/
     ├── multi_object_tracking.ipynb
+    ├── train_output.gif
+    ├── test_output.gif
     ├── train_output.mp4
     ├── test_output.mp4
     └── README.md
@@ -148,6 +152,3 @@ Navigate into any project directory to view and run the corresponding notebook:
 - **Temporal Action Recognition**: Open `01_temporal_action_recognition/temporal_action_recognition.ipynb`
 - **Vision Transformer**: Open `02_vision_transformer/vision_transformer_from_scratch.ipynb`
 - **Multi-Object Tracking**: Open `03_tracking_by_detection/multi_object_tracking.ipynb`
-
-> [!NOTE]
-> Pre-computed tracking video output demos (`train_output.mp4`, `test_output.mp4`) and visual figures are included directly in the repository for preview. Raw dataset video folders are omitted from Git tracking via `.gitignore`.

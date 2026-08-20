@@ -31,9 +31,10 @@ tracking_test.avi
 train_output.avi
 test_output.avi
 
-# Allow tracking video outputs inside 03_tracking_by_detection folder
+# Allow tracking video outputs & animated previews inside 03_tracking_by_detection folder
 !03_tracking_by_detection/*.avi
 !03_tracking_by_detection/*.mp4
+!03_tracking_by_detection/*.gif
 
 # Large Archives & Model Weights
 *.zip
