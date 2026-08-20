@@ -44,7 +44,19 @@ Tracked Output Video     ──►  Render Bounding Boxes, Track IDs, and Fading
    - `n_init` threshold (e.g. 3 consecutive hits) promotes tentative tracks to confirmed tracks.
    - `max_age` threshold (e.g. 30 frames without match) deletes lost tracks.
 
-## Input & Output Data
+## Output Video Results & Visualizations
+
+The rendered multi-object tracking output videos displaying bounding boxes, active Track IDs, and fading trajectory tails:
+
+### 1. Training Video Output (`train_output.mp4`)
+<video src="train_output.mp4" controls width="100%"></video>
+
+### 2. Test Video Output (`test_output.mp4`)
+<video src="test_output.mp4" controls width="100%"></video>
+
+---
+
+## Input & Output Data Configuration
 
 - **Input Videos**: `tracking_train.avi`, `tracking_test.avi`
 - **Tuned Configuration Parameters**:
@@ -52,10 +64,10 @@ Tracked Output Video     ──►  Render Bounding Boxes, Track IDs, and Fading
   - `iou_threshold`: 0.20 (Minimum IoU required for valid match)
   - `max_age`: 30 (Frame persistence before track removal)
   - `n_init`: 3 (Hits required for track confirmation)
-- **Output Files**:
-  - `train_output.avi` (Rendered tracked video on training stream)
-  - `test_output.avi` (Rendered tracked video on test stream)
-  - `mot_notebook_analysis.png` (Static analytical visualization plots)
+- **Output Video Files**:
+  - `train_output.mp4` / `train_output.avi` (Rendered tracked video on training stream)
+  - `test_output.mp4` / `test_output.avi` (Rendered tracked video on test stream)
+  - `mot_notebook_analysis.png` (Static analytical trajectory & state visualization plots)
 
 ## Execution Notes
 

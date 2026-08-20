@@ -54,6 +54,18 @@ Tracked Output
 
 ---
 
+## Multi-Object Tracking Output Demos
+
+The rendered output videos displaying bounding box detections, persistent Track IDs, and fading motion trajectories:
+
+### Tracking Result - Training Stream (`train_output.mp4`)
+<video src="03_tracking_by_detection/train_output.mp4" controls width="100%"></video>
+
+### Tracking Result - Test Stream (`test_output.mp4`)
+<video src="03_tracking_by_detection/test_output.mp4" controls width="100%"></video>
+
+---
+
 ## Technologies
 
 - **Language**: Python 3.10+
@@ -81,7 +93,7 @@ Tracked Output
 | :--- | :--- | :--- | :--- |
 | **Temporal Action Recognition** | ResNet-18 + LSTM | UCF11 (11 classes) | **45.10% Test Accuracy** (5 epochs) |
 | **Vision Transformer** | ViT from Scratch | CIFAR-10 (10 classes) | **69.94% Test Accuracy** (25 epochs) |
-| **Multi-Object Tracking** | YOLOv8 + Kalman + Hungarian | Tracking Videos | Output videos generated (`train_output.avi`, `test_output.avi`) |
+| **Multi-Object Tracking** | YOLOv8 + Kalman + Hungarian | Tracking Videos | **Rendered video outputs** (`train_output.mp4`, `test_output.mp4`) |
 
 ---
 
@@ -105,6 +117,8 @@ Computer-Vision-Systems/
 │
 └── 03_tracking_by_detection/
     ├── multi_object_tracking.ipynb
+    ├── train_output.mp4
+    ├── test_output.mp4
     └── README.md
 ```
 
@@ -117,7 +131,7 @@ Computer-Vision-Systems/
 Clone the repository and install the required dependencies:
 
 ```bash
-git clone https://github.com/your-username/Computer-Vision-Systems.git
+git clone https://github.com/Utkarsh44484/Computer-Vision-Systems.git
 cd Computer-Vision-Systems
 pip install -r requirements.txt
 ```
@@ -136,4 +150,4 @@ Navigate into any project directory to view and run the corresponding notebook:
 - **Multi-Object Tracking**: Open `03_tracking_by_detection/multi_object_tracking.ipynb`
 
 > [!NOTE]
-> Training outputs and visualization figures generated during notebook runs are stored locally alongside the notebooks. Raw datasets and generated video streams are omitted from Git tracking via `.gitignore`.
+> Pre-computed tracking video output demos (`train_output.mp4`, `test_output.mp4`) and visual figures are included directly in the repository for preview. Raw dataset video folders are omitted from Git tracking via `.gitignore`.
